@@ -1,8 +1,8 @@
 ## Database
-> Store timetable of each grade, semester that student can enroll
+   Store timetable of each grade, semester that student can enroll
 
 ## Java Swing
-> * All design for GUI
+   All design for GUI
 
 ### Client
 > * Enter user's student ID, grade, semester
