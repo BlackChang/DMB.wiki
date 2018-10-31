@@ -1,3 +1,3 @@
-# Welcome to _**Do My Best**_ wiki for Network Term Project.
+# [Software Department] 2018 Network Term Project
 
 
