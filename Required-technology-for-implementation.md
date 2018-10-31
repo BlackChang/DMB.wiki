@@ -9,6 +9,7 @@
 > * Enter user's preference of professor, no class day
 > * Be provided contents of Inter-class time 
 > * Chat with other users
+
 ### Server
 > * Make optimize timetable by using entered user's information
 > * Receive chatting contents from users
