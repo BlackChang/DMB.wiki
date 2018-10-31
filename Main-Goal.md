@@ -1,6 +1,4 @@
-## 1. Main Goal
-## 2. Contents
-## 3. Key feature
-## 4. Required technology for implementation
-## 5. Member Information
-## 6. Timeline
+## Main Goal
+
+> * **To make your timetable automatically with user's requirements. (교수님,공강)**
+> * **To utilize user's spare time(inter-class) efficiently**
