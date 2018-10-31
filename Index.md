@@ -1,6 +1,6 @@
-[## 1. Main Goal](https://github.com/BlackChang/DMB/wiki/Main Goal)
-## 2. Contents
-## 3. Key feature
-## 4. Required technology for implementation
-## 5. Member Information
-## 6. Timeline
+## [1. Main Goal](https://github.com/BlackChang/DMB/wiki/Main-Goal)
+## [2. Contents](https://github.com/BlackChang/DMB/wiki/Contents)
+## [3. Key feature](https://github.com/BlackChang/DMB/wiki/Key-feature)
+## [4. Required technology for implementation](https://github.com/BlackChang/DMB/wiki/Required-technology-for-implementation)
+## [5. Member Information](https://github.com/BlackChang/DMB/wiki/Member-Information)
+## [6. Timeline](https://github.com/BlackChang/DMB/wiki/Timeline)
