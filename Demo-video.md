@@ -1,3 +1,3 @@
 ***
-[[https://github.com/BlackChang/DMB/blob/94c340a7e8b3413ca7b71127eae7b704d19aaa0e/DMB_DEMO.gif|alt=octocat]]
+[[https://github.com/BlackChang/DMB/blob/36633e9d95267bf9229befddfcd5a1417f2a6bb9/DMB_DEMO.mp4|alt=octocat]]
 ***
