@@ -1,3 +1,3 @@
 ***
-[![Alt text](https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13049278&filePath=L2Rpc2sxL25ld2RhdGEvMjAxNy8yMS9DTFM0L1dSVF9UUkVBU1VSRV9IVU5UXzIwMTcwOTExXzQxNg==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=4)](https://youtu.be/AYReimzt0uY)
+[[https://github.com/BlackChang/DMB/blob/94c340a7e8b3413ca7b71127eae7b704d19aaa0e/DMB_DEMO.gif|alt=octocat]]
 ***
