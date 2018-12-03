@@ -17,7 +17,7 @@
 
 ***
 
-### Matching 
+### Matching
 * After the timetable has been confirmed
 * Click the block corresponding to the spare time
 * Enter the chatting room where people with the same spare time can enter
@@ -25,3 +25,13 @@
 * Add the ability to whisper to the like-minded people.
 
 <img src="https://user-images.githubusercontent.com/44048226/47782723-46320d00-dd44-11e8-9b77-8f94e2d4acb2.gif" width="300" height="500">
+
+### Chatting Room
+* If users have a timetable that server provided, Users can use chatting function.
+* Users can enter the chat room via the button.
+* When a user logs in, the chat room notifies all users who are logged in.
+* The chat room shows the names of the users currently connected.
+* If the user double-clicks the name of another user, the whisper function can be used.
+
+### Whisper
+* When the user uses the whisper function, the user's whisper chat room opens in a pop-up window, and the other users receive a whisper notification in the entire chat room.
