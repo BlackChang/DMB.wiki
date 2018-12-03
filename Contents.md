@@ -13,14 +13,11 @@
 * Then select No-class day and the preferred professors, which server brings from databases.
 * Send it to the server and Server provide timetable according to the user's options.
 
-<img src="https://user-images.githubusercontent.com/44048226/47782715-3f0aff00-dd44-11e8-9d1f-024437178719.gif" width="200" height="100">
-
 ***
 
 ### Matching
 * Server provides a timetable to a user.
 * If user clicks to the chatting button, then user enter the chatting room.
-<img src="https://user-images.githubusercontent.com/44048226/47782723-46320d00-dd44-11e8-9b77-8f94e2d4acb2.gif" width="300" height="500">
 
 ***
 
