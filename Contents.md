@@ -1,7 +1,17 @@
-### Enter user information
-* Enter the student number, grade, semester and select No-class day,the preferred professor
-* Send it to the server and the server will load the class time information from the database
-* Provide timetables according to the user's options
+### First!
+* If a user wants to use our program, User have to sign up our program according to procedures.
+* Enter the student number, password, and name.
+* Save the user's information in a server database.
+
+### Second!
+* After user signs up our program, the user can log-in our program.
+* If there is a timetable created by the user, the server displays the timetable to the user. If there is no timetable created, the user must create a timetable.
+
+### Third!
+* Because the user does not have a timetable in the database, the user must create a timetable.
+* Enter the grade, semester and the server retrieves the lecture information that matches the options entered in the database. 
+* Then select No-class day and the preferred professors, which server brings from databases.
+* Send it to the server and Server provide timetable according to the user's options.
 
 <img src="https://user-images.githubusercontent.com/44048226/47782715-3f0aff00-dd44-11e8-9d1f-024437178719.gif" width="200" height="100">
 
@@ -15,4 +25,3 @@
 * Add the ability to whisper to the like-minded people.
 
 <img src="https://user-images.githubusercontent.com/44048226/47782723-46320d00-dd44-11e8-9b77-8f94e2d4acb2.gif" width="300" height="500">
-
