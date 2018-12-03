@@ -18,12 +18,8 @@
 ***
 
 ### Matching
-* After the timetable has been confirmed
-* Click the block corresponding to the spare time
-* Enter the chatting room where people with the same spare time can enter
-* After you enter, it helps you to spend time effectively by chatting with many people 
-* Add the ability to whisper to the like-minded people.
-
+* Server provides a timetable to a user.
+* If user click to the chatting button, then user enter the chatting room.
 <img src="https://user-images.githubusercontent.com/44048226/47782723-46320d00-dd44-11e8-9b77-8f94e2d4acb2.gif" width="300" height="500">
 
 ### Chatting Room
