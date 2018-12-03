@@ -19,8 +19,10 @@
 
 ### Matching
 * Server provides a timetable to a user.
-* If user click to the chatting button, then user enter the chatting room.
+* If user clicks to the chatting button, then user enter the chatting room.
 <img src="https://user-images.githubusercontent.com/44048226/47782723-46320d00-dd44-11e8-9b77-8f94e2d4acb2.gif" width="300" height="500">
+
+***
 
 ### Chatting Room
 * If users have a timetable that server provided, Users can use chatting function.
