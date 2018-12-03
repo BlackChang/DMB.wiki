@@ -3,5 +3,8 @@
 |:------|:--------:|:-------:|:------:|:----------:|
 Student ID| 201533630 | 201533646 | 201533662 | 201533664|
 Email |gais0726@gmail.com|jhtop96@naver.com|dnjs7651@gmail.com|adamsin@naver.com|
-Role |Excel File Managing|Linking JAVA and Excel File|JAVA SWING Chatting Design |JAVA SWING Client Design|
+Role |Chat, whisper function, socket programming|Make timetable algorithm|Linking JAVA, Excel File, Generalization|JAVA SWING Client Design, JAVA SWING Chatting Design, UI |
 
+
+
+***
