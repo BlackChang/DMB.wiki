@@ -16,8 +16,8 @@
 > * Send chatting contents to all users  
 
 ***
-Multi-Thread
-JDBC
-Swing
-Socket Programming
+* Multi-Thread
+* JDBC
+* Swing
+* Socket Programming
 
